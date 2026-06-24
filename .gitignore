@@ -11,3 +11,4 @@ wheels/
 
 # Exclude Markdown files
 *.md
+!README.md
